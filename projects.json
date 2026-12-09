@@ -1,5 +1,12 @@
 [
   {
+    "name": "2d-animation",
+    "url": "https://ibrezm1.github.io/2d-animation",
+    "github_url": "https://github.com/ibrezm1/2d-animation",
+    "description": "",
+    "pushed_at": "2026-11-25T14:44:01Z"
+  },
+  {
     "name": "Agile-poker-estimation-springboot",
     "url": "https://ibrezm1.github.io/Agile-poker-estimation-springboot",
     "github_url": "https://github.com/ibrezm1/Agile-poker-estimation-springboot",
@@ -130,7 +137,7 @@
     "url": "https://ibrezm1.github.io/ibrezm1.github.io",
     "github_url": "https://github.com/ibrezm1/ibrezm1.github.io",
     "description": "",
-    "pushed_at": "2026-12-07T05:37:30Z"
+    "pushed_at": "2026-12-08T09:18:54Z"
   },
   {
     "name": "kakooma-fun-game",
