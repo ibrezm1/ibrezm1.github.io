@@ -137,7 +137,7 @@
     "url": "https://ibrezm1.github.io/ibrezm1.github.io",
     "github_url": "https://github.com/ibrezm1/ibrezm1.github.io",
     "description": "",
-    "pushed_at": "2026-12-08T09:18:54Z"
+    "pushed_at": "2026-12-09T08:56:17Z"
   },
   {
     "name": "kakooma-fun-game",
@@ -166,6 +166,13 @@
     "github_url": "https://github.com/ibrezm1/kids-color-animate",
     "description": "",
     "pushed_at": "2026-05-30T11:32:21Z"
+  },
+  {
+    "name": "lemo-opuscar-animation",
+    "url": "https://ibrezm1.github.io/lemo-opuscar-animation",
+    "github_url": "https://github.com/ibrezm1/lemo-opuscar-animation",
+    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+    "pushed_at": "2026-11-26T09:48:06Z"
   },
   {
     "name": "LogicPuzzle",
