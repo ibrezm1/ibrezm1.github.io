@@ -105,6 +105,13 @@
     "pushed_at": "2026-10-25T01:59:23Z"
   },
   {
+    "name": "firebase-demo",
+    "url": "https://ibrezm1.github.io/firebase-demo",
+    "github_url": "https://github.com/ibrezm1/firebase-demo",
+    "description": "",
+    "pushed_at": "2026-12-13T04:15:38Z"
+  },
+  {
     "name": "flashcard-viewer",
     "url": "https://ibrezm1.github.io/flashcard-viewer",
     "github_url": "https://github.com/ibrezm1/flashcard-viewer",
@@ -137,7 +144,7 @@
     "url": "https://ibrezm1.github.io/ibrezm1.github.io",
     "github_url": "https://github.com/ibrezm1/ibrezm1.github.io",
     "description": "",
-    "pushed_at": "2026-12-11T13:06:49Z"
+    "pushed_at": "2026-12-12T13:14:42Z"
   },
   {
     "name": "kakooma-fun-game",
